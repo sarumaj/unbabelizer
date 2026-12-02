@@ -11,7 +11,7 @@ classifiers = [
   "Operating System :: OS Independent",
 ]
 dependencies = [
-  "babel==2.18.0",
+  "babel==2.19.0",
   "deep-translator==1.11.4",
   "jmespath==1.1.0",
   "polib==1.2.0",
