@@ -1,3 +1,9 @@
+## 1.3.3 - 2026-12-07
+
+### Dependencies
+
+- update dependency babel to v2.19.0
+
 ## 1.3.2 - 2026-11-23
 
 ### Dependencies
